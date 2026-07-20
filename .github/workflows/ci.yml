@@ -37,7 +37,7 @@ jobs:
           elixir-version: "1.19.5"
           otp-version: "29.0"
 
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: "22"
 
