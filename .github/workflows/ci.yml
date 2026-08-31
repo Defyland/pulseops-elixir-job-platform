@@ -75,7 +75,7 @@ jobs:
         run: docker build -t pulseops-ci:${{ github.sha }} .
 
       - name: Generate image SBOM
-        uses: anchore/sbom-action@v0.24.0
+        uses: anchore/sbom-action@v0.24.2
         with:
           image: pulseops-ci:${{ github.sha }}
           artifact-name: pulseops-sbom.spdx.json
